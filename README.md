@@ -23,7 +23,7 @@ A responsive browser extension manager built with HTML, CSS and JavaScript. The 
 
 ## Live Demo
 
-[View Live Project](YOUR_GITHUB_PAGES_URL)
+[View Live Project](https://kingwrds.github.io/Browser-Extension/)
 
 ## Author
 
